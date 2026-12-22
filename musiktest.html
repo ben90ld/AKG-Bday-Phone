@@ -1,0 +1,5 @@
+<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="referrer" content="strict-origin-when-cross-origin"><title>Musiktest</title></head><body><button id="s">Test starten</button><div id="yp"></div><pre id="o">bereit</pre><script>
+const T=[['fn8JP4rUP2I',57],['imLtm4MXTrA',0],['fa5yYeZUckc',0],['PPyCdl3balI',0],['XZ868t23Pb4',0],['tr3c07UfwKg',0]];let p,i=-1,t,L=s=>o.textContent+='\n'+s;
+window.onYouTubeIframeAPIReady=()=>{p=new YT.Player('yp',{width:360,height:203,videoId:T[0][0],playerVars:{start:57,playsinline:1,origin:location.origin},events:{onReady:()=>L('Player da'),onError:e=>{L(T[i][0]+' FEHLER '+e.data);clearTimeout(t);n()}}})};
+function n(){i++;if(i>=T.length){L('FERTIG');return}p.loadVideoById({videoId:T[i][0],startSeconds:T[i][1]});t=setTimeout(()=>{L(T[i][0]+' Status '+p.getPlayerState()+' bei '+p.getCurrentTime().toFixed(1)+' s, '+p.getVideoData().title);n()},6000)}
+s.onclick=n;const e=document.createElement('script');e.src='https://www.youtube.com/iframe_api';document.head.append(e)</script></body></html>
